@@ -1,11 +1,11 @@
 class Solution {
     public int hammingWeight(int n) {
-        int t = n,r = 0,count = 0;
-        while(t != 0){
-            r = t % 2;
-            if(r == 1) count++;
-            t = t / 2;
+        int c = 0,r = 0;
+        while(n != 0){
+            r = n%2;
+            if(r ==1) c++;
+            n/=2;
         }
-        return count;
+        return c;
     }
 }
